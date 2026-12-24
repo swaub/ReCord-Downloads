@@ -1,0 +1,14 @@
+name: I have an idea
+description: Suggest something for ReCord
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like ReCord to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would you use it?

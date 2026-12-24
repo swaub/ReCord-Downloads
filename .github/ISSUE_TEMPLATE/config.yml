@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ReCord website
+    url: https://get-record.vercel.app
+    about: Download, changelog, plugins and privacy
