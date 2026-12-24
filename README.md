@@ -50,11 +50,11 @@ Both apps after a minute on the Friends page, on the same laptop:
 
 | | ReCord | Discord |
 |---|---:|---:|
-| Memory | **37 MB** | 722 MB |
+| Memory | **13 MB** | 722 MB |
 | Processes | **1** | 8 |
-| Space on disk | **76 MB** | 1,406 MB |
+| Space on disk | **79 MB** | 1,406 MB |
 
-*Measured on December 23, 2026 on Windows 11, with ReCord 1.0.6 and the official Discord app. Memory is what Task Manager shows, added up over all processes. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
+*Measured on Windows 11: the official Discord app on December 23, 2026 and ReCord 1.0.8 on December 24, 2026. Memory is what Task Manager shows, added up over all processes. ReCord gives memory it isn't using back to Windows, so it takes more while you scroll, watch videos or are in a call. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
 
 ## Install it
 
@@ -137,7 +137,7 @@ It isn't public. This repository has the installers and the release notes.
 
 <br>
 
-Not yet. ReCord is for Windows right now. Linux is planned next, then Android.
+Not yet. ReCord is for Windows right now. A Linux version is planned, then Android.
 
 </details>
 
