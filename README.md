@@ -28,8 +28,8 @@ Log in with your normal account and your servers, DMs and friends are all there.
 | Feature | What you get |
 |---|---|
 | **Chat** | Servers, DMs, group chats, threads, forums, reactions, stickers, GIFs and voice messages |
-| **Call** | Voice channels and calls in DMs and groups, with a volume for each person |
-| **Camera** | See everyone's camera and turn on yours, with a blurred background if you like |
+| **Call** | Voice channels and calls in DMs and groups, with a volume for each person and a soundboard. A call can have its own window |
+| **Camera** | See everyone's camera and turn on yours, with a blurred background or your own picture behind you |
 | **Share your screen** | A window or the whole screen, with sound. You pick the resolution and frame rate, without Nitro |
 | **Favorites** | Your favorite GIFs, stickers and emoji from Discord are already there |
 | **Plugins** | 130 of them, all built in. [See the full list](https://get-record.vercel.app/plugins) |
@@ -50,16 +50,16 @@ Both apps after a minute on the Friends page, on the same laptop:
 
 | | ReCord | Discord |
 |---|---:|---:|
-| Memory | **13 MB** | 722 MB |
+| Memory | **12 MB** | 722 MB |
 | Processes | **1** | 8 |
-| Space on disk | **79 MB** | 1,406 MB |
+| Space on disk | **80 MB** | 1,406 MB |
 
-*Measured on Windows 11: the official Discord app on December 23, 2026 and ReCord 1.0.8 on December 24, 2026. Memory is what Task Manager shows, added up over all processes. ReCord gives memory it isn't using back to Windows, so it takes more while you scroll, watch videos or are in a call. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
+*Measured on Windows 11: the official Discord app on December 23, 2026 and ReCord 1.0.9 on December 24, 2026. Memory is what Task Manager shows, added up over all processes. ReCord gives memory it isn't using back to Windows, so it takes more while you scroll, watch videos or are in a call. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
 
 ## Install it
 
 1. [Download ReCordSetup.exe](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCordSetup.exe).
-2. Open it and click **Install**. You need 64-bit Windows, but no admin rights.
+2. Open it, pick another folder or drive if you like, and click **Install**. You need 64-bit Windows, but no admin rights.
 3. Log in on Discord's own page.
 
 ReCord keeps itself up to date after that. You can uninstall it from Windows settings like any other app.
