@@ -36,7 +36,7 @@ Log in with your normal account and your servers, DMs and friends are all there.
 
 ## Make it yours
 
-Pick one of 20 gradients or mix your own, and change the accent color and the fonts.
+Pick one of 20 gradients or mix your own, and change the accent color and the fonts. You also choose how fast the animations are, or turn them off.
 
 | Aurora | Dusk |
 |:---:|:---:|
@@ -50,11 +50,11 @@ Both apps after a minute on the Friends page, on the same laptop:
 
 | | ReCord | Discord |
 |---|---:|---:|
-| Memory | **12 MB** | 722 MB |
+| Memory | **21 MB** | 722 MB |
 | Processes | **1** | 8 |
 | Space on disk | **80 MB** | 1,406 MB |
 
-*Measured on Windows 11: the official Discord app on December 23, 2026 and ReCord 1.0.9 on December 24, 2026. Memory is what Task Manager shows, added up over all processes. ReCord gives memory it isn't using back to Windows, so it takes more while you scroll, watch videos or are in a call. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
+*Measured on Windows 11: the official Discord app on December 23, 2026 and ReCord 1.0.10 on December 24, 2026. Memory is what Task Manager shows, added up over all processes. ReCord gives memory it isn't using back to Windows, so it takes more while you scroll, watch videos or are in a call. Each app had a different account logged in, and the one in Discord is in more servers, so your numbers will be different.*
 
 ## Install it
 
