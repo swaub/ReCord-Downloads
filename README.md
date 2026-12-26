@@ -4,11 +4,13 @@
 
 # ReCord
 
-**A Discord client for Windows, written in Rust.**
+**A Discord client for Windows and Linux, written in Rust.**
 
-[![Latest version](https://img.shields.io/github/v/release/swaub/ReCord-Downloads?label=version&color=7c3aed)](https://github.com/swaub/ReCord-Downloads/releases/latest) ![Windows](https://img.shields.io/badge/for-Windows-0078d4) ![Written in Rust](https://img.shields.io/badge/written_in-Rust-b7410e)
+[![Latest version](https://img.shields.io/github/v/release/swaub/ReCord-Downloads?label=version&color=7c3aed)](https://github.com/swaub/ReCord-Downloads/releases/latest) ![Windows and Linux](https://img.shields.io/badge/for-Windows_and_Linux-0078d4) ![Written in Rust](https://img.shields.io/badge/written_in-Rust-b7410e)
 
 <a href="https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCordSetup.exe"><img src="pictures/download.svg" width="300" height="60" alt="Download for Windows"></a>
+
+For Linux: [.deb for Ubuntu, Debian and Mint](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCord-linux.deb) or [.tar.xz for other distributions](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCord-linux.tar.xz)
 
 [Website](https://get-record.vercel.app) · [What's new](https://get-record.vercel.app/changelog) · [Plugins](https://get-record.vercel.app/plugins) · [Privacy](https://get-record.vercel.app/privacy) · [Report a problem](https://github.com/swaub/ReCord-Downloads/issues/new/choose)
 
@@ -58,11 +60,30 @@ Both apps after a minute on the Friends page, on the same laptop:
 
 ## Install it
 
+### Windows
+
 1. [Download ReCordSetup.exe](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCordSetup.exe).
 2. Open it, pick another folder or drive if you like, and click **Install**. You need 64-bit Windows, but no admin rights.
 3. Log in on Discord's own page.
 
 ReCord keeps itself up to date after that. You can uninstall it from Windows settings like any other app.
+
+### Linux
+
+On Ubuntu, Debian and Mint, [download ReCord-linux.deb](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCord-linux.deb) and open it, or install it from a terminal in your Downloads folder:
+
+```sh
+sudo apt install ./ReCord-linux.deb
+```
+
+On other distributions, [download ReCord-linux.tar.xz](https://github.com/swaub/ReCord-Downloads/releases/latest/download/ReCord-linux.tar.xz), unpack it and run ReCordSetup. It installs ReCord for your user only, so it doesn't need a password:
+
+```sh
+tar xf ReCord-linux.tar.xz
+./ReCord/ReCordSetup
+```
+
+You need a 64-bit system from 2022 or newer, such as Ubuntu 22.04, Debian 12 or Fedora 36. If something is missing, ReCord shows you the command to install it. After that, ReCord updates itself.
 
 <details>
 <summary><b>Windows shows a warning</b></summary>
@@ -84,10 +105,16 @@ Some PCs have Smart App Control turned on, which blocks unsigned apps completely
 
 <br>
 
-Open PowerShell in your Downloads folder and run:
+On Windows, open PowerShell in your Downloads folder and run:
 
 ```powershell
 (Get-FileHash .\ReCordSetup.exe).Hash
+```
+
+On Linux, open a terminal there and run:
+
+```sh
+sha256sum ReCord-linux.*
 ```
 
 The result should match the SHA-256 that GitHub shows next to the file on the [release page](https://github.com/swaub/ReCord-Downloads/releases/latest). Capital letters don't matter. If it doesn't match, delete the file and download it again.
@@ -101,7 +128,7 @@ The result should match the SHA-256 that GitHub shows next to the file on the [r
 
 <br>
 
-No. You log in on Discord's own page. ReCord gets a login key from Discord, and Windows encrypts that key on your PC.
+No. You log in on Discord's own page. ReCord gets a login key from Discord and keeps it encrypted on your PC.
 
 </details>
 
@@ -133,11 +160,11 @@ It isn't public. This repository has the installers and the release notes.
 </details>
 
 <details>
-<summary><b>Does it run on Mac, Linux or phones?</b></summary>
+<summary><b>Does it run on Mac or phones?</b></summary>
 
 <br>
 
-Not yet. ReCord is for Windows right now. A Linux version is planned, then Android.
+Not yet. ReCord is for Windows and Linux right now. Android is next.
 
 </details>
 

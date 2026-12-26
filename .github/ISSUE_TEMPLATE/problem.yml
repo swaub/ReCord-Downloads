@@ -17,14 +17,14 @@ body:
     attributes:
       label: ReCord version
       description: You find it in Settings, under About ReCord.
-      placeholder: 1.0.7
+      placeholder: 1.1.0
     validations:
       required: true
   - type: dropdown
-    id: windows
+    id: system
     attributes:
-      label: Windows version
-      options: [Windows 11, Windows 10]
+      label: System
+      options: [Windows 11, Windows 10, Ubuntu, Debian, Linux Mint, Fedora, Arch Linux, openSUSE, Another Linux]
     validations:
       required: true
   - type: textarea
